@@ -1,7 +1,7 @@
 # This is demo on how to link libpointmatcher to an
 # external project.
 
-cmake_minimum_required (VERSION 2.8)
+cmake_minimum_required(VERSION 3.28)
 project(convert)
 
 set (CMAKE_CXX_STANDARD 11)
